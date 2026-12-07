@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Divesh Adivarekar&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 42, Total Commits  : 2017, Total PRs: 89, Total Issues: 18, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 42, Total Commits  : 2018, Total PRs: 89, Total Issues: 18, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 116.56084022747443;
+        stroke-dashoffset: 116.55366912278387;
       }
     }
   
